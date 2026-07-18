@@ -3,6 +3,6 @@
 import { redirect } from 'next/navigation';
 
 export default function Home() {
-  redirect('/ordo-v9-f');
+  redirect('/ldi/v9/h1/1/org');
   return null;
 } 
